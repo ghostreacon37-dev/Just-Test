@@ -1,5 +1,0 @@
-# One user agent per line. Every run picks one randomly (not back-to-back repeat) from this file.
-# Format (one device per line):
-# ({ name: 'iPhone-15-Pro', ua: 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.2 Mobile/15E148 Safari/604.1', platform: 'iPhone', cores: 6, mem: 8 })
-# Plain user-agent string per line also works.
-# Lines starting with # are ignored. If this file is empty, built-in UA pool in bot/randomProfile.js is used.
