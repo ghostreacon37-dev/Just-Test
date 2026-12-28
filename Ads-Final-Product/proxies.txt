@@ -1,0 +1,7 @@
+# One proxy per line. Every run picks one randomly from this file.
+# Formats:
+# http://170.168.15.43:10808
+# socks5://170.168.15.43:10808
+# socks4://170.168.15.43:10808
+# Bare IP:PORT is treated as http://
+# Lines starting with # are ignored. Leave empty/commented = no proxy (direct connection).
